@@ -215,7 +215,12 @@ function ExercisePanel({
       <p className="mt-4 text-center text-xs tracking-wide text-text-secondary uppercase">Difficulty</p>
       <div className="mt-2 flex justify-center gap-2">
         {difficultyOptions.map((opt) => (
-          <Chip key={opt.value} active={difficulty === opt.value} onClick={() => setDifficulty(opt.value)}>
+          <Chip
+            key={opt.value}
+            active={difficulty === opt.value}
+            tone={opt.value === 'maximum' ? 'secondary' : 'accent'}
+            onClick={() => setDifficulty(opt.value)}
+          >
             {opt.label}
           </Chip>
         ))}

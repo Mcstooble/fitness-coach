@@ -9,8 +9,10 @@
   --color-border-strong: #3d424a;
   --color-text-primary: #f1f2ef;
   --color-text-secondary: #93989e;
-  --color-accent: #c5f542;
-  --color-accent-muted: #9cbe3a;
+  --color-accent: #2f7bff;
+  --color-accent-muted: #1f5fe0;
+  --color-accent-secondary: #ff7a29;
+  --color-accent-secondary-muted: #e8631a;
   --color-warning: #c98a2c;
   --color-error: #c14b4b;
 
