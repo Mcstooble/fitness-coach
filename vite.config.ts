@@ -4,7 +4,9 @@ import { defineConfig } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
 
 // https://vite.dev/config/
-export default defineConfig({
+export default defineConfig(({ command }) => ({
+  // GitHub Pages serves the build from /fitness-coach/, not the domain root.
+  base: command === 'build' ? '/fitness-coach/' : '/',
   resolve: {
     alias: {
       '@': path.resolve(import.meta.dirname, 'src'),
@@ -19,7 +21,10 @@ export default defineConfig({
         name: 'Fitness Coach',
         short_name: 'Coach',
         description: 'Personal AI fitness and performance coach',
-        start_url: '/',
+        // Relative, not absolute — correct under GitHub Pages' /fitness-coach/ subpath
+        // and under a root deployment alike.
+        start_url: '.',
+        scope: '.',
         display: 'standalone',
         background_color: '#101113',
         theme_color: '#101113',
@@ -43,4 +48,4 @@ export default defineConfig({
       },
     }),
   ],
-})
+}))
