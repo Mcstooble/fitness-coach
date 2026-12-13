@@ -1,0 +1,193 @@
+{
+  "sessions": [
+    {
+      "import_ref": "seed-lower-001",
+      "session_type": "lower",
+      "date": null,
+      "exercises": [
+        {
+          "name": "Back Squat",
+          "weight_type": "total_barbell",
+          "sets": [
+            {
+              "weight_kg": 70,
+              "reps": 8,
+              "is_warmup": false
+            }
+          ],
+          "movement_pattern": "squat"
+        },
+        {
+          "name": "Deadlift",
+          "weight_type": "total_barbell",
+          "sets": [
+            {
+              "weight_kg": 60,
+              "reps": 8,
+              "is_warmup": false
+            },
+            {
+              "weight_kg": 70,
+              "reps": 10,
+              "is_warmup": false
+            }
+          ],
+          "movement_pattern": "hinge"
+        },
+        {
+          "name": "Walking Lunge",
+          "weight_type": "per_dumbbell",
+          "sets": [
+            {
+              "weight_kg": 20,
+              "reps": 16,
+              "is_warmup": false
+            },
+            {
+              "weight_kg": 20,
+              "reps": 16,
+              "is_warmup": false
+            },
+            {
+              "weight_kg": 20,
+              "reps": 16,
+              "is_warmup": false
+            }
+          ],
+          "movement_pattern": "squat"
+        }
+      ]
+    },
+    {
+      "import_ref": "seed-upper-2026-12-04",
+      "session_type": "upper",
+      "date": "2026-12-04",
+      "exercises": [
+        {
+          "name": "Flat Dumbbell Bench Press",
+          "weight_type": "per_dumbbell",
+          "sets": [
+            {
+              "weight_kg": 17.5,
+              "reps": null,
+              "is_warmup": true
+            },
+            {
+              "weight_kg": 22.5,
+              "reps": null,
+              "is_warmup": true
+            },
+            {
+              "weight_kg": 27.5,
+              "reps": 9,
+              "is_warmup": false
+            },
+            {
+              "weight_kg": 27.5,
+              "reps": 9,
+              "is_warmup": false
+            }
+          ],
+          "movement_pattern": "push"
+        },
+        {
+          "name": "Incline Dumbbell Press",
+          "weight_type": "per_dumbbell",
+          "sets": [
+            {
+              "weight_kg": 22.5,
+              "reps": null,
+              "is_warmup": false
+            },
+            {
+              "weight_kg": 22.5,
+              "reps": null,
+              "is_warmup": false
+            },
+            {
+              "weight_kg": 22.5,
+              "reps": null,
+              "is_warmup": false
+            }
+          ],
+          "movement_pattern": "push"
+        },
+        {
+          "name": "Lateral Raise",
+          "weight_type": "per_dumbbell",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 12,
+              "is_warmup": false
+            },
+            {
+              "weight_kg": 10,
+              "reps": 12,
+              "is_warmup": false
+            },
+            {
+              "weight_kg": 10,
+              "reps": 12,
+              "is_warmup": false
+            }
+          ],
+          "movement_pattern": "push"
+        },
+        {
+          "name": "Biceps Curl",
+          "weight_type": "per_dumbbell",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": null,
+              "is_warmup": false
+            },
+            {
+              "weight_kg": 17.5,
+              "reps": null,
+              "is_warmup": false
+            },
+            {
+              "weight_kg": 15,
+              "reps": null,
+              "is_warmup": false
+            }
+          ],
+          "movement_pattern": "pull"
+        }
+      ]
+    }
+  ],
+  "rehabilitation_exercises": [
+    {
+      "name": "Wide-stance Squat",
+      "cue_notes": null
+    },
+    {
+      "name": "Split Squat",
+      "cue_notes": "Pelvic positioning cue"
+    },
+    {
+      "name": "Heavy Slow Quad Extension",
+      "cue_notes": null
+    },
+    {
+      "name": "Iliopsoas Leg Lift",
+      "cue_notes": null
+    },
+    {
+      "name": "Gradual Return to Running",
+      "cue_notes": null
+    },
+    {
+      "name": "Controlled Downhill Running",
+      "cue_notes": null
+    }
+  ],
+  "injury": {
+    "name": "Iliopsoas / hip flexor",
+    "status": "monitoring",
+    "notes": "Existing rehab requirement carried over from prior physiotherapy."
+  }
+}

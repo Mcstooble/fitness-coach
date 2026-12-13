@@ -1,0 +1,51 @@
+@import 'tailwindcss';
+
+/* Dark industrial athletic performance — see docs/architecture.md §4 */
+@theme {
+  --color-bg: #101113;
+  --color-bg-secondary: #191b1e;
+  --color-surface: #22252a;
+  --color-border: #2f3339;
+  --color-text-primary: #f1f2ef;
+  --color-text-secondary: #93989e;
+  --color-accent: #c5f542;
+  --color-accent-muted: #9cbe3a;
+  --color-warning: #c98a2c;
+  --color-error: #c14b4b;
+
+  --font-sans: 'Inter', 'IBM Plex Sans', system-ui, sans-serif;
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  --radius-sm: 2px;
+  --radius-DEFAULT: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  --spacing-touch-sm: 44px;
+  --spacing-touch-lg: 64px;
+
+  --text-metric-lg: 3rem;
+  --text-metric-lg--line-height: 1;
+  --text-metric-lg--font-weight: 600;
+  --text-metric-md: 1.75rem;
+  --text-metric-md--line-height: 1.1;
+  --text-metric-md--font-weight: 600;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-bg text-text-primary font-sans antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display;
+  }
+}
