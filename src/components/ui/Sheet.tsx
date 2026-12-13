@@ -14,7 +14,7 @@ export function Sheet({ open, onClose, title, children }: SheetProps) {
   return createPortal(
     <div className="fixed inset-0 z-50 flex items-end justify-center bg-black/60" onClick={onClose}>
       <div
-        className="w-full max-w-lg rounded-t-lg border-t border-border bg-bg-secondary p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))]"
+        className="w-full max-w-lg rounded-t-lg border-t border-border-strong bg-bg-secondary p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))]"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="mb-4 flex items-center justify-between">

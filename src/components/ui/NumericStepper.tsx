@@ -18,7 +18,7 @@ export function NumericStepper({ label, value, step = 1, unit, onChange, classNa
           type="button"
           aria-label={`Decrease ${label}`}
           onClick={() => onChange(Math.max(0, value - step))}
-          className="flex h-touch-sm w-touch-sm items-center justify-center rounded-md border border-border bg-surface text-xl text-text-primary active:bg-bg-secondary"
+          className="flex h-touch-sm w-touch-sm items-center justify-center rounded-md border border-border-strong bg-surface text-xl text-text-primary transition-transform duration-150 hover:border-text-secondary active:scale-[0.94] active:bg-bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
         >
           −
         </button>
@@ -30,7 +30,7 @@ export function NumericStepper({ label, value, step = 1, unit, onChange, classNa
           type="button"
           aria-label={`Increase ${label}`}
           onClick={() => onChange(value + step)}
-          className="flex h-touch-sm w-touch-sm items-center justify-center rounded-md border border-border bg-surface text-xl text-text-primary active:bg-bg-secondary"
+          className="flex h-touch-sm w-touch-sm items-center justify-center rounded-md border border-border-strong bg-surface text-xl text-text-primary transition-transform duration-150 hover:border-text-secondary active:scale-[0.94] active:bg-bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
         >
           +
         </button>

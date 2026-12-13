@@ -4,6 +4,8 @@ import { Button } from '@/components/ui/Button'
 import { Chip } from '@/components/ui/Chip'
 import { NumericStepper } from '@/components/ui/NumericStepper'
 import { Sheet } from '@/components/ui/Sheet'
+import { inputClass } from '@/components/ui/inputClass'
+import { clsx } from '@/lib/clsx'
 import { SessionSummary } from './SessionSummary'
 import type { DraftSession, Difficulty, WorkoutExercise } from './types'
 
@@ -127,7 +129,7 @@ export function StageFocus() {
           onChange={(e) => setAdjustRequest(e.target.value)}
           placeholder='e.g. "squat rack is occupied" or "reduce intensity, hip is tight"'
           rows={3}
-          className="w-full resize-none rounded-md border border-border bg-surface p-3 text-sm text-text-primary placeholder:text-text-secondary focus:border-accent focus:outline-none"
+          className={clsx('w-full resize-none p-3 text-sm', inputClass)}
         />
         <Button variant="secondary" className="mt-3" onClick={handleAdjustSubmit}>
           Send
@@ -173,7 +175,7 @@ function ExercisePanel({
 
   if (!currentSet) {
     return (
-      <div className="rounded-md border border-border bg-bg-secondary p-4 text-center text-text-secondary">
+      <div className="rounded-md border border-border-strong bg-bg-secondary p-4 text-center text-text-secondary">
         {exercise.name} — complete
       </div>
     )
@@ -182,7 +184,7 @@ function ExercisePanel({
   const completedCount = exercise.sets.filter((s) => s.status === 'completed').length
 
   return (
-    <div className="rounded-md border border-border bg-bg-secondary p-5">
+    <div className="rounded-md border border-border-strong bg-bg-secondary p-5">
       <div className="flex items-baseline justify-between">
         <h2 className="font-display text-xl font-semibold">{exercise.name}</h2>
         <span className="font-mono text-sm text-text-secondary">

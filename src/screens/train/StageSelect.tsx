@@ -3,6 +3,8 @@ import { useNavigate } from 'react-router-dom'
 import { Card } from '@/components/ui/Card'
 import { Chip } from '@/components/ui/Chip'
 import { Button } from '@/components/ui/Button'
+import { inputClass } from '@/components/ui/inputClass'
+import { clsx } from '@/lib/clsx'
 import { buildFixtureSession } from './fixtures'
 import type { DraftSession, SessionCheckin } from './types'
 
@@ -32,11 +34,11 @@ export function StageSelect() {
   }
 
   return (
-    <div className="flex flex-col gap-5 p-4 pb-24">
+    <div className="flex flex-col gap-6 p-4 pb-24">
       <h1 className="font-display text-2xl font-semibold">Train</h1>
 
       <section>
-        <p className="mb-2 text-sm text-text-secondary">Choose a session</p>
+        <p className="mb-3 text-xs font-medium tracking-wide text-text-secondary uppercase">Choose a session</p>
         <div className="flex flex-wrap gap-2">
           {sessionOptions.map((opt) => (
             <Chip key={opt.value} active={sessionType === opt.value} onClick={() => setSessionType(opt.value)}>
@@ -49,12 +51,12 @@ export function StageSelect() {
           onChange={(e) => setCustom(e.target.value)}
           placeholder="Or describe a custom session…"
           rows={2}
-          className="mt-3 w-full resize-none rounded-md border border-border bg-surface p-3 text-sm text-text-primary placeholder:text-text-secondary focus:border-accent focus:outline-none"
+          className={clsx('mt-3 w-full resize-none p-3 text-sm', inputClass)}
         />
       </section>
 
       <Card>
-        <p className="mb-3 text-sm text-text-secondary">Quick check-in</p>
+        <p className="mb-4 text-xs font-medium tracking-wide text-text-secondary uppercase">Quick check-in</p>
         <div className="flex flex-col gap-4">
           <CheckinSlider
             label="Energy"
@@ -77,7 +79,7 @@ export function StageSelect() {
               type="number"
               value={checkin.availableMinutes}
               onChange={(e) => setCheckin((c) => ({ ...c, availableMinutes: Number(e.target.value) }))}
-              className="h-touch-sm w-20 rounded-md border border-border bg-surface px-2 text-center font-mono"
+              className={clsx('h-touch-sm w-20 px-2 text-center font-mono', inputClass)}
             />
           </label>
         </div>

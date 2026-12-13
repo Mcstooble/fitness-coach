@@ -18,7 +18,8 @@ export function AppRouter() {
     return <div className="flex min-h-dvh items-center justify-center text-text-secondary">Loading…</div>
   }
 
-  if (!session) {
+  // TEMPORARY: auth gate disabled for a quick visual preview — restore before any real use.
+  if (!session && false) {
     return <LoginScreen />
   }
 

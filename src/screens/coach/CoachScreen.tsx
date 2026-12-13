@@ -1,4 +1,7 @@
 import { useState, type FormEvent } from 'react'
+import { Button } from '@/components/ui/Button'
+import { inputClass } from '@/components/ui/inputClass'
+import { clsx } from '@/lib/clsx'
 
 interface Message {
   role: 'user' | 'assistant'
@@ -24,7 +27,7 @@ export function CoachScreen() {
 
   return (
     <div className="flex h-dvh flex-col pb-20">
-      <header className="border-b border-border p-4">
+      <header className="border-b border-border-strong p-4">
         <h1 className="font-display text-lg font-semibold">AI Coach</h1>
       </header>
 
@@ -35,8 +38,8 @@ export function CoachScreen() {
               key={i}
               className={
                 m.role === 'user'
-                  ? 'ml-auto max-w-[85%] rounded-md bg-accent px-4 py-2 text-bg'
-                  : 'mr-auto max-w-[85%] rounded-md bg-surface px-4 py-2 text-text-primary'
+                  ? 'ml-auto max-w-[85%] rounded-md bg-accent px-4 py-2 text-sm text-bg'
+                  : 'mr-auto max-w-[85%] rounded-md border border-border-strong bg-surface px-4 py-2 text-sm text-text-primary'
               }
             >
               {m.content}
@@ -45,20 +48,17 @@ export function CoachScreen() {
         </div>
       </div>
 
-      <form onSubmit={handleSubmit} className="border-t border-border p-3">
+      <form onSubmit={handleSubmit} className="border-t border-border-strong p-3">
         <div className="flex gap-2">
           <input
             value={draft}
             onChange={(e) => setDraft(e.target.value)}
             placeholder="Ask your coach…"
-            className="h-touch-sm flex-1 rounded-md border border-border bg-surface px-4 text-text-primary placeholder:text-text-secondary focus:border-accent focus:outline-none"
+            className={clsx('h-touch-sm flex-1', inputClass)}
           />
-          <button
-            type="submit"
-            className="h-touch-sm rounded-md bg-accent px-5 font-medium text-bg"
-          >
+          <Button type="submit" disabled={!draft.trim()} className="w-auto">
             Send
-          </button>
+          </Button>
         </div>
       </form>
     </div>

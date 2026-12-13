@@ -1,6 +1,8 @@
 import { useState, type FormEvent } from 'react'
 import { supabase } from '@/lib/supabase/client'
 import { Button } from '@/components/ui/Button'
+import { inputClass } from '@/components/ui/inputClass'
+import { clsx } from '@/lib/clsx'
 
 export function LoginScreen() {
   const [mode, setMode] = useState<'sign_in' | 'sign_up'>('sign_in')
@@ -37,7 +39,7 @@ export function LoginScreen() {
           placeholder="Email"
           value={email}
           onChange={(e) => setEmail(e.target.value)}
-          className="h-touch-sm rounded-md border border-border bg-surface px-4 text-text-primary placeholder:text-text-secondary focus:border-accent focus:outline-none"
+          className={clsx('h-touch-sm', inputClass)}
         />
         <input
           type="password"
@@ -46,7 +48,7 @@ export function LoginScreen() {
           placeholder="Password"
           value={password}
           onChange={(e) => setPassword(e.target.value)}
-          className="h-touch-sm rounded-md border border-border bg-surface px-4 text-text-primary placeholder:text-text-secondary focus:border-accent focus:outline-none"
+          className={clsx('h-touch-sm', inputClass)}
         />
 
         {error && <p className="text-sm text-error">{error}</p>}
